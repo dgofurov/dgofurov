@@ -1,5 +1,6 @@
-## Hi there 👋
+## 👋 Hi, I'm G'ofurov Doniyor
 
+🎓 Computer Engineering student at Turin Polytechnic University in Tashkent
 <!--
 **dgofurov/dgofurov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
